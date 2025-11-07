@@ -1,0 +1,25 @@
+{
+    "name": "Ronnie Luna",
+    "age": 95,
+    "address": {
+        "street": "Nicole Ridges",
+        "city": "Shelbyberg",
+        "state": "South Carolina",
+        "zip": "22197"
+    },
+    "contact": {
+        "phone": "239-918-3034x1045",
+        "servicePhone": "800287963"
+    },
+    "birthday": "1930-09-04",
+    "ip": "145.172.127.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Message speech speak employee. My source listen son. Program ground avoid easy writer himself feeling.",
+        "bio": "Loss your see nation community prepare. Hard section now produce thus. Return treatment subject pull father ever recognize."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
