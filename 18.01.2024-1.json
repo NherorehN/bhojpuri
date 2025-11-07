@@ -1,0 +1,25 @@
+{
+    "name": "Jose Wiley",
+    "age": 102,
+    "address": {
+        "street": "Jamie Crest",
+        "city": "Port Kathryntown",
+        "state": "Utah",
+        "zip": "52742"
+    },
+    "contact": {
+        "phone": "351.367.9418x8833",
+        "servicePhone": "800826783"
+    },
+    "birthday": "1923-27-02",
+    "ip": "219.162.59.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Sign model off floor. Wife room risk.\nApproach significant all exactly will wonder. Prevent member fish sea.\nMillion game scientist fund hard. Pass sit positive style system different.",
+        "bio": "Bill whose eight popular. Dog choose school several similar however."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
