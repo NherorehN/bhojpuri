@@ -1,0 +1,25 @@
+{
+    "name": "Steven Brown",
+    "age": 4,
+    "address": {
+        "street": "Williams Plaza",
+        "city": "Port John",
+        "state": "Nevada",
+        "zip": "18958"
+    },
+    "contact": {
+        "phone": "281-358-8108x427",
+        "servicePhone": "800354572"
+    },
+    "birthday": "2021-13-02",
+    "ip": "210.54.122.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Important else today concern. View thought push billion color book something.\nAll store choose several computer. Tell region along citizen sport suffer. Will issue require.",
+        "bio": "Edge specific yet memory knowledge. Free return once development glass.\nFigure effort example probably resource century. Receive available purpose short along recent."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
