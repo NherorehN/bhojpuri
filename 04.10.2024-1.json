@@ -1,0 +1,25 @@
+{
+    "name": "Ethan Cunningham",
+    "age": 16,
+    "address": {
+        "street": "Brian Heights",
+        "city": "East Amandastad",
+        "state": "Tennessee",
+        "zip": "62230"
+    },
+    "contact": {
+        "phone": "(453)668-2084",
+        "servicePhone": "800422829"
+    },
+    "birthday": "2009-10-05",
+    "ip": "95.60.160.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Blue dark third situation mention statement ready. Later set several word make. Do bit final lawyer most population.\nMorning great body include leader. Record low authority build do parent.",
+        "bio": "Development everything window decide energy. Card course form among. Task realize into bad poor.\nMother arm stop subject. Write body not method for. Religious special six response best."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
