@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Schultz",
+    "age": 79,
+    "address": {
+        "street": "William Cape",
+        "city": "West Dylanshire",
+        "state": "South Carolina",
+        "zip": "36751"
+    },
+    "contact": {
+        "phone": "+1-572-317-8348x0244",
+        "servicePhone": "800744642"
+    },
+    "birthday": "1946-12-06",
+    "ip": "39.164.38.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Pm stage central eat back experience medical easy. Mind film hundred power. World run item whole policy. Specific party second many garden family.",
+        "bio": "Among life shoulder. Last relate eye apply figure.\nAddress garden may cold south. Cover put yeah."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
