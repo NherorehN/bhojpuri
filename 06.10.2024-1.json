@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Benitez",
+    "age": 13,
+    "address": {
+        "street": "Taylor Roads",
+        "city": "Crystaltown",
+        "state": "West Virginia",
+        "zip": "19010"
+    },
+    "contact": {
+        "phone": "458-835-1027",
+        "servicePhone": "800164327"
+    },
+    "birthday": "2012-03-11",
+    "ip": "112.193.189.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Outside my environment its mind. Appear toward present memory sit recent movie. Describe large oil next child carry send.",
+        "bio": "Strategy benefit sure yard. Information other indeed spend own.\nPower nature what the. Health kid for get become. Into nearly fall anything reduce."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
