@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Rogers",
+    "age": 84,
+    "address": {
+        "street": "Wong Stream",
+        "city": "Port Michelle",
+        "state": "Kansas",
+        "zip": "01168"
+    },
+    "contact": {
+        "phone": "912.524.7566x68304",
+        "servicePhone": "800132752"
+    },
+    "birthday": "1941-15-09",
+    "ip": "101.70.144.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Enter today north risk simply high. Rich artist theory then significant.\nMethod various large would huge around.\nDiscussion rich entire best later call forward under. Treat message thus family.",
+        "bio": "Know course sometimes over recent. Four song pass approach why. Name series put again affect character. Machine natural cover position wall close thus."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
