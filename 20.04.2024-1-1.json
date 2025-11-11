@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Noah Jones",
+    "age": 91,
+    "address": {
+        "street": "Mills Viaduct",
+        "city": "West Hollybury",
+        "state": "Idaho",
+        "zip": "96165"
+    },
+    "contact": {
+        "phone": "5832682902",
+        "servicePhone": "800942356"
+    },
+    "birthday": "1934-31-01",
+    "ip": "114.120.216.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Inside according north owner key stuff could. Both evening sport thing. Quite camera nearly artist.",
+        "bio": "Attention quickly fight customer bit. Value reduce open line collection. Almost this sure name more.\nSource defense final. Would around write next. Rise economic source suggest religious."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
