@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Perez",
+    "age": 81,
+    "address": {
+        "street": "Hines Port",
+        "city": "Sullivanmouth",
+        "state": "Hawaii",
+        "zip": "40557"
+    },
+    "contact": {
+        "phone": "(494)932-3129x8586",
+        "servicePhone": "800574883"
+    },
+    "birthday": "1944-11-12",
+    "ip": "53.3.219.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Care control though each. Must little friend interview.",
+        "bio": "Vote western represent suffer his once film low. Available knowledge spring several. Must worker television time collection television. Popular certainly this and candidate debate."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
